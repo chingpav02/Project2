@@ -1,0 +1,28 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "រចនា UI/UX",
+      "description": "បង្កើតបទពិសោធន៍ប្រើប្រាស់ដ៏ល្អឥតខ្ចោះលើទូរស័ព្ទ និងកុំព្យូទ័រ។",
+      "icon": "🎨"
+    },
+    {
+      "id": 2,
+      "title": "អភិវឌ្ឍន៍ Web",
+      "description": "សរសេរកូដបង្កើតវេបសាយដែលមានល្បឿនលឿន និងសុវត្ថិភាព។",
+      "icon": "💻"
+    },
+    {
+      "id": 3,
+      "title": "Graphic Design",
+      "description": "រចនា Logo និង Brand Identity សម្រាប់ក្រុមហ៊ុនរបស់អ្នក។",
+      "icon": "✒️"
+    },
+    {
+      "id": 4,
+      "title": "SEO Marketing",
+      "description": "ជួយឱ្យវេបសាយរបស់អ្នកជាប់ចំណាត់ថ្នាក់លេខ ១ លើ Google។",
+      "icon": "🚀"
+    }
+  ]
+}

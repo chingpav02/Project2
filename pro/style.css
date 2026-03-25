@@ -1,0 +1,76 @@
+:root {
+    --pink: #ff6b9d;
+    --blue: #2d2d6a;
+    --gray: #777;
+    --light: #f4f7ff;
+}
+
+html { scroll-behavior: smooth; } /* ធ្វើឱ្យ Scroll រលូន */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Khmer OS Battambang', sans-serif; }
+body { background-color: var(--light); color: var(--blue); }
+/* កំណត់ឱ្យ Header ជាប់នៅខាងលើ */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* ឱ្យវានៅពីលើ Content ផ្សេងៗ */
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* រៀបចំ Nav ក្នុង Header */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    height: 70px; /* កំណត់កម្ពស់ច្បាស់លាស់ */
+}
+
+/* សំខាន់៖ បន្ថែមចន្លោះពីលើសម្រាប់ Body កុំឱ្យវាបាំង Hero Section */
+body {
+    padding-top: 70px; 
+    scroll-behavior: smooth; /* ធ្វើឱ្យ Scroll រលូនពេលចុច Menu */
+}
+
+/* បន្ថែមស្ទីលបន្តិចបន្តួចពេល Scroll (ប្រើជាមួយ JS ខាងក្រោម) */
+header.scrolled {
+    padding: 5px 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px); /* ធ្វើឱ្យ Header ថ្លាៗស្អាត */
+}
+
+/* Nav & Hero (រក្សាទុកកូដចាស់ និងបន្ថែម) */
+nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: white; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-right: 20px; }
+nav ul li a { text-decoration: none; color: var(--blue); font-weight: bold; }
+
+.hero { display: flex; align-items: center; padding: 100px 10%; }
+.hero-content h1 { font-size: 60px; color: var(--blue); }
+.hero-image img { width: 100%; max-width: 500px; }
+.hero-image { flex: 1; text-align: center; }
+.hero-image img { width: 100%; max-width: 500px;border-radius: 50%; box-shadow: 0 20px 30px 0;animation: float 4s infinite ease-in-out; }
+
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+
+/* About Section */
+.about-section { padding: 80px 10%; text-align: center; background-color: white; }
+.about-section h2 { font-size: 32px; margin-bottom: 20px; color: var(--pink); }
+.about-section p { max-width: 800px; margin: 0 auto; color: var(--gray); font-size: 18px; }
+
+/* Services Section */
+.services-section { padding: 80px 10%; text-align: center; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 40px; }
+.card { background: white; padding: 30px; border-radius: 15px; transition: 0.3s; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.card:hover { transform: translateY(-10px); border-bottom: 4px solid var(--pink); }
+
+/* Contact Section */
+.contact-section { padding: 80px 10%; background: white; text-align: center; }
+.contact-container { max-width: 600px; margin: 40px auto; }
+form { display: flex; flex-direction: column; gap: 15px; }
+input, textarea { padding: 15px; border: 1px solid #ddd; border-radius: 10px; outline: none; }
+button[type="submit"] { background: var(--pink); color: white; border: none; padding: 15px; border-radius: 10px; cursor: pointer; font-weight: bold; }
+
+footer { padding: 30px; text-align: center; background: var(--blue); color: white; }
